@@ -1,0 +1,26 @@
+{
+  "name": "prototipo-abiteve",
+  "version": "1.0.0",
+  "description": "Prototipo web inmobiliario para ABITE (Punto Fijo, Falcón) con Node.js y Docker",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "inmobiliaria",
+    "abite",
+    "paraguana",
+    "punto-fijo",
+    "nodejs",
+    "docker"
+  ],
+  "author": "ABITE",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

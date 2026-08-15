@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ABITE — Inmobiliaria Premium en Paraguaná, Punto Fijo</title>
+  <meta name="description" content="ABITE es la plataforma inmobiliaria líder en Paraguaná. Casas, apartamentos, townhouses y locales en venta y alquiler en Punto Fijo, Estado Falcón con asesoría legal completa." />
+  
+  <!-- Favicon -->
+  <link rel="icon" href="images/logo-icon.jpg" type="image/jpeg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo" id="logo-link" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
+        <img src="images/logo-icon.jpg" alt="ABITE Icon" class="main-logo-icon" style="height: 45px; width: auto; mix-blend-mode: multiply;" />
+        <img src="images/logo-text.jpg" alt="ABITE Text" class="main-logo-text" style="height: 30px; width: auto; mix-blend-mode: multiply;" />
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#inicio" class="nav-link active">Inicio</a>
+        <a href="#propiedades" class="nav-link">Propiedades</a>
+        <a href="#calculadora" class="nav-link">Calculadora</a>
+        <a href="#agentes" class="nav-link">Agentes</a>
+        <a href="#testimonios" class="nav-link">Testimonios</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Currency Switcher -->
+        <div class="currency-switcher" id="currency-switcher" title="Seleccionar moneda">
+          <button class="curr-btn active" data-curr="USD">$ USD</button>
+          <button class="curr-btn" data-curr="EUR">€ EUR</button>
+          <button class="curr-btn" data-curr="VES">Bs. VES</button>
+        </div>
+
+        <!-- Favorites Button -->
+        <button class="btn-icon fav-drawer-btn" id="fav-drawer-toggle" aria-label="Ver favoritos">
+          <svg viewBox="0 0 24 24" fill="#FF385C" width="18" height="18">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+          </svg>
+          <span class="fav-count-badge" id="fav-count-badge">0</span>
+        </button>
+
+        <!-- WhatsApp Button -->
+        <a href="https://wa.me/+584126682909?text=Hola%20ABITE,%20deseo%20m%C3%A1s%20informaci%C3%B3n%20sobre%20propiedades%20en%20Punto%20Fijo." class="btn-whatsapp" target="_blank" id="nav-wa-btn">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+          <span>WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= HERO SECTION (LIGHT LUXURY) ================= -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <img src="images/hero_background_1786645848232.jpg" alt="Punto Fijo, Paraguaná" class="hero-img" />
+      <div class="hero-overlay"></div>
+    </div>
+    
+    <div class="hero-content">
+      <div class="hero-pill-badge">
+        <span class="pulse-dot"></span>
+        <span>Inmobiliaria Líder y Asesoría Jurídica en Paraguaná</span>
+      </div>
+      
+      <h1 class="hero-title">Encuentra tu próximo hogar o inversión en Punto Fijo</h1>
+      <p class="hero-subtitle">Casas exclusivas, apartamentos con vista, townhouses y locales comerciales con respaldo legal integral.</p>
+      
+      <!-- Luminous Search Card -->
+      <div class="search-box" id="search-box">
+        <div class="search-tabs">
+          <button class="stab active" data-tab="all" id="tab-todo">Todos</button>
+          <button class="stab" data-tab="sale" id="tab-venta">En Venta</button>
+          <button class="stab" data-tab="rent" id="tab-alquiler">En Alquiler</button>
+          <button class="stab" data-tab="featured" id="tab-nuevo">Destacados 🔥</button>
+        </div>
+
+        <div class="search-bar">
+          <!-- Text Keyword -->
+          <div class="search-field search-field-text">
+            <label for="search-keyword">Palabra clave</label>
+            <div class="input-with-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+                <circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <input type="text" id="search-keyword" placeholder="Ej: Piscina, Terranova, Centro..." />
+            </div>
+          </div>
+
+          <div class="search-divider"></div>
+
+          <!-- Location -->
+          <div class="search-field">
+            <label for="search-location">Ubicación</label>
+            <select id="search-location">
+              <option value="">Todas las zonas</option>
+              <option value="Terranova">Terranova</option>
+              <option value="La Lagunita">La Lagunita</option>
+              <option value="Salamar">Salamar</option>
+              <option value="Centro">Centro de Punto Fijo</option>
+              <option value="Bahia">Bahía de los Taques</option>
+              <option value="San Roman">San Román</option>
+            </select>
+          </div>
+
+          <div class="search-divider"></div>
+
+          <!-- Type -->
+          <div class="search-field">
+            <label for="search-type">Tipo</label>
+            <select id="search-type">
+              <option value="">Todos los tipos</option>
+              <option value="townhouse">Townhouse</option>
+              <option value="casa">Casa</option>
+              <option value="apartamento">Apartamento</option>
+              <option value="local">Local Comercial</option>
+            </select>
+          </div>
+
+          <div class="search-divider"></div>
+
+          <!-- Price -->
+          <div class="search-field">
+            <label for="search-price">Rango de Precio</label>
+            <select id="search-price">
+              <option value="">Cualquier precio</option>
+              <option value="under-1k">Hasta $1,000 / mes (Alquiler)</option>
+              <option value="under-60k">Hasta $60,000</option>
+              <option value="60k-150k">$60,000 - $150,000</option>
+              <option value="over-150k">Más de $150,000</option>
+            </select>
+          </div>
+
+          <!-- Submit Button -->
+          <button class="btn-search" id="search-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="18" height="18">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+            </svg>
+            <span>Buscar</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Live Results Counter Badge -->
+      <div class="search-status-bar">
+        <span id="results-count-text">Mostrando todas las propiedades disponibles</span>
+        <button class="btn-reset-filters" id="btn-reset-filters" style="display:none;">Limpiar filtros ✕</button>
+      </div>
+
+      <!-- Hero Stats -->
+      <div class="hero-stats">
+        <div class="hstat">
+          <span class="hstat-num">120+</span>
+          <span class="hstat-label">Inmuebles Disponibles</span>
+        </div>
+        <div class="hstat-div"></div>
+        <div class="hstat">
+          <span class="hstat-num">100%</span>
+          <span class="hstat-label">Respaldo Jurídico</span>
+        </div>
+        <div class="hstat-div"></div>
+        <div class="hstat">
+          <span class="hstat-num">200+</span>
+          <span class="hstat-label">Operaciones Exitosas</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CATEGORIES BAR ================= -->
+  <section class="categories-bar">
+    <div class="container">
+      <div class="cats-wrapper">
+        <div class="cats-scroll" id="cats-scroll">
+          <button class="cat-btn active" data-cat="all"><span class="cat-ico">🏢</span><span>Todas</span></button>
+          <button class="cat-btn" data-cat="townhouse"><span class="cat-ico">🏡</span><span>Townhouses</span></button>
+          <button class="cat-btn" data-cat="casa"><span class="cat-ico">🏠</span><span>Casas</span></button>
+          <button class="cat-btn" data-cat="apartamento"><span class="cat-ico">🏙️</span><span>Apartamentos</span></button>
+          <button class="cat-btn" data-cat="local"><span class="cat-ico">🏪</span><span>Locales Comerciales</span></button>
+        </div>
+        <div class="sort-selector">
+          <label for="sort-select">Ordenar por:</label>
+          <select id="sort-select">
+            <option value="featured">Destacadas</option>
+            <option value="price-asc">Precio: Menor a Mayor</option>
+            <option value="price-desc">Precio: Mayor a Menor</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROPERTIES SECTION ================= -->
+  <section class="props-section" id="propiedades">
+    <div class="container">
+      <div class="sec-header">
+        <div>
+          <div class="sec-tag">Catálogo Exclusivo</div>
+          <h2 class="sec-title">Propiedades Seleccionadas</h2>
+          <p class="sec-sub">Oportunidades verificadas con documentación legal al día en Paraguaná</p>
+        </div>
+        <a href="https://abiteve.com/listings/" class="see-all" id="see-all-btn" target="_blank">
+          Ver cartera completa en ABITE.VE &rarr;
+        </a>
+      </div>
+
+      <div class="props-grid" id="props-grid">
+        <!-- Renderizado dinámicamente por app.js -->
+      </div>
+
+      <div class="no-results-box" id="no-results-box" style="display:none;">
+        <div class="no-res-icon">🔍</div>
+        <h3>No se encontraron propiedades</h3>
+        <p>Intenta ajustar los criterios de búsqueda o limpia los filtros activos.</p>
+        <button class="btn-primary-reset" onclick="resetAllFilters()">Restablecer búsqueda</button>
+      </div>
+
+      <div class="load-more-w">
+        <button class="btn-load-more" id="load-more-btn">
+          <span>Explorar más inmuebles</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MORTGAGE CALCULATOR WIDGET ================= -->
+  <section class="calc-section" id="calculadora">
+    <div class="container">
+      <div class="calc-card">
+        <div class="calc-header">
+          <div class="sec-tag">Herramienta Financiera</div>
+          <h2 class="sec-title">Calculadora de Inversión y Cuotas</h2>
+          <p class="sec-sub">Estima tu presupuesto mensual y pagos de financiamiento inmobiliario en tiempo real.</p>
+        </div>
+
+        <div class="calc-grid">
+          <div class="calc-controls">
+            <!-- Price Slider -->
+            <div class="calc-field">
+              <div class="calc-label-row">
+                <label>Valor de la propiedad</label>
+                <span class="calc-val-badge" id="calc-prop-val-display">$110,000</span>
+              </div>
+              <input type="range" id="calc-price-slider" min="20000" max="500000" step="5000" value="110000" class="calc-range"/>
+              <div class="range-marks"><span>$20k</span><span>$250k</span><span>$500k</span></div>
+            </div>
+
+            <!-- Down payment slider -->
+            <div class="calc-field">
+              <div class="calc-label-row">
+                <label>Inicial / Pago inicial (%)</label>
+                <span class="calc-val-badge" id="calc-down-val-display">30% ($33,000)</span>
+              </div>
+              <input type="range" id="calc-down-slider" min="10" max="70" step="5" value="30" class="calc-range"/>
+              <div class="range-marks"><span>10%</span><span>40%</span><span>70%</span></div>
+            </div>
+
+            <!-- Term & Rate -->
+            <div class="calc-row-2">
+              <div class="calc-field">
+                <div class="calc-label-row">
+                  <label>Plazo (Años)</label>
+                  <span class="calc-val-badge" id="calc-term-display">15 Años</span>
+                </div>
+                <input type="range" id="calc-term-slider" min="3" max="30" step="1" value="15" class="calc-range"/>
+              </div>
+              <div class="calc-field">
+                <div class="calc-label-row">
+                  <label>Tasa estimada anual</label>
+                  <span class="calc-val-badge" id="calc-rate-display">7.5%</span>
+                </div>
+                <input type="range" id="calc-rate-slider" min="3.0" max="15.0" step="0.5" value="7.5" class="calc-range"/>
+              </div>
+            </div>
+          </div>
+
+          <!-- Calculation Summary Output -->
+          <div class="calc-summary">
+            <div class="calc-sum-head">
+              <span>Cuota mensual estimada</span>
+              <h3 class="calc-monthly-price" id="calc-monthly-result">$713 / mes</h3>
+            </div>
+            
+            <div class="calc-breakdown">
+              <div class="cbreak-item">
+                <span>Monto a Financiar</span>
+                <strong id="calc-loan-amount">$77,000</strong>
+              </div>
+              <div class="cbreak-item">
+                <span>Pago Inicial Requerido</span>
+                <strong id="calc-down-amount">$33,000</strong>
+              </div>
+              <div class="cbreak-item">
+                <span>Total Intereses Estimados</span>
+                <strong id="calc-total-interest">$51,340</strong>
+              </div>
+            </div>
+
+            <a href="https://wa.me/+584126682909?text=Hola%20ABITE,%20utilic%C3%A9%20la%20calculadora%20financiera%20y%20deseo%20asesor%C3%ADa%20sobre%20planes%20de%20pago." class="btn-calc-action" target="_blank">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+              </svg>
+              <span>Consultar plan personalizado</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= VALUE PROPOSITION ================= -->
+  <section class="vp-section">
+    <div class="container">
+      <div class="vp-grid">
+        <div class="vp-card">
+          <div class="vp-icon-w"><span class="vp-icon">📈</span></div>
+          <h3>Inversión Inteligente</h3>
+          <p>Te guiamos para elegir inmuebles con alto potencial de revalorización y retorno seguro en Paraguaná.</p>
+        </div>
+        <div class="vp-card">
+          <div class="vp-icon-w"><span class="vp-icon">🤝</span></div>
+          <h3>Cierres Seguros</h3>
+          <p>Acompañamiento integral de principio a fin para compradores, arrendatarios y propietarios.</p>
+        </div>
+        <div class="vp-card">
+          <div class="vp-icon-w"><span class="vp-icon">⚖️</span></div>
+          <h3>Asesoría Legal Completa</h3>
+          <p>Redacción de contratos, solvencias municipales, fichas catastrales y revisión exhaustiva de títulos.</p>
+        </div>
+        <div class="vp-card">
+          <div class="vp-icon-w"><span class="vp-icon">👥</span></div>
+          <h3>Equipo Multidisciplinario</h3>
+          <p>Abogados, ingenieros, tasadores y asesores comerciales dedicados a maximizar tu patrimonio.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= AGENTS SECTION ================= -->
+  <section class="agents-section" id="agentes">
+    <div class="container">
+      <div class="sec-header">
+        <div>
+          <div class="sec-tag">Nuestro Equipo</div>
+          <h2 class="sec-title">Asesores Inmobiliarios Expertos</h2>
+          <p class="sec-sub">Profesionales dedicados al mercado inmobiliario en Punto Fijo y Falcón</p>
+        </div>
+        <a href="https://abiteve.com/agents-2/" class="see-all" target="_blank">Conocer a todos &rarr;</a>
+      </div>
+
+      <div class="agents-grid">
+        <div class="acard">
+          <div class="acard-img-w">
+            <img src="images/agent_gustavo_1786645920239.jpg" alt="Gustavo Andrade" class="acard-img"/>
+            <span class="acard-badge">Abogado & Fundador</span>
+          </div>
+          <div class="acard-body">
+            <h3 class="aname">Gustavo Andrade</h3>
+            <p class="arole">Fundador & Asesor Legal</p>
+            <p class="abio">Especialista en Derecho Inmobiliario y Comercial. Brinda seguridad jurídica en cada operación y compraventa.</p>
+            <a href="https://wa.me/+584126682909?text=Hola%20Gustavo,%20deseo%20asesor%C3%ADa%20legal%20inmobiliaria." class="acard-btn" target="_blank">Contactar a Gustavo</a>
+          </div>
+        </div>
+
+        <div class="acard">
+          <div class="acard-img-w">
+            <img src="images/agent_norelis_1786645930976.jpg" alt="Norelis Mendez" class="acard-img"/>
+            <span class="acard-badge">Asesora Senior</span>
+          </div>
+          <div class="acard-body">
+            <h3 class="aname">Norelis Mendez</h3>
+            <p class="arole">Asesora Inmobiliaria Senior</p>
+            <p class="abio">Especializada en captación residencial, negociación de alquileres ejecutivos y atención personalizada.</p>
+            <a href="https://wa.me/+584126682909?text=Hola%20Norelis,%20deseo%20informaci%C3%B3n%20sobre%20propiedades." class="acard-btn" target="_blank">Contactar a Norelis</a>
+          </div>
+        </div>
+
+        <div class="acard">
+          <div class="acard-img-w">
+            <img src="images/agent_gustavo_1786645920239.jpg" alt="Felix Cardozo" class="acard-img" style="filter:hue-rotate(45deg) saturate(0.8);"/>
+            <span class="acard-badge">Comercial</span>
+          </div>
+          <div class="acard-body">
+            <h3 class="aname">Félix Cardozo</h3>
+            <p class="arole">Especialista en Bienes Comerciales</p>
+            <p class="abio">Gestión de locales, galpones, tasaciones y desarrollo de proyectos comerciales en la península.</p>
+            <a href="https://wa.me/+584126682909?text=Hola%20F%C3%A9lix,%20busco%20inmuebles%20comerciales." class="acard-btn" target="_blank">Contactar a Félix</a>
+          </div>
+        </div>
+
+        <div class="acard">
+          <div class="acard-img-w">
+            <img src="images/agent_norelis_1786645930976.jpg" alt="Emmanuel Gotopo" class="acard-img" style="filter:hue-rotate(210deg) saturate(0.7);"/>
+            <span class="acard-badge">Ingeniería</span>
+          </div>
+          <div class="acard-body">
+            <h3 class="aname">Emmanuel Gotopo</h3>
+            <p class="arole">Ingeniero Inmobiliario</p>
+            <p class="abio">Evaluación estructural, viabilidad técnica de terrenos y optimización de proyectos de construcción.</p>
+            <a href="https://wa.me/+584126682909?text=Hola%20Emmanuel,%20necesito%20evaluaci%C3%B3n%20t%C3%A9cnica." class="acard-btn" target="_blank">Contactar a Emmanuel</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS SECTION ================= -->
+  <section class="testi-section" id="testimonios">
+    <div class="container">
+      <div class="sec-header centered">
+        <div class="sec-tag">Confianza Comprobada</div>
+        <h2 class="sec-title">Lo que dicen nuestros clientes</h2>
+        <p class="sec-sub">Experiencias reales de quienes compraron, alquilaron e invirtieron con nosotros</p>
+      </div>
+
+      <div class="testi-grid">
+        <div class="tcard">
+          <div class="tstars">⭐⭐⭐⭐⭐</div>
+          <blockquote>"Comprar mi townhouse en Terranova parecía un proceso complejo, pero Gustavo y su equipo hicieron que todo fuera transparente e impecable legalmente."</blockquote>
+          <div class="tauthor">
+            <div class="tavatar">RG</div>
+            <div>
+              <p class="tname">Ricardo Gómez</p>
+              <p class="trole">Comprador en Terranova</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="tcard">
+          <div class="tstars">⭐⭐⭐⭐⭐</div>
+          <blockquote>"Tengo mis apartamentos en alquiler con ABITE. Filtraje de inquilinos excelente y puntualidad absoluta en la administración. 100% recomendados."</blockquote>
+          <div class="tauthor">
+            <div class="tavatar">AP</div>
+            <div>
+              <p class="tname">Ana María Perdomo</p>
+              <p class="trole">Propietaria & Arrendadora</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="tcard">
+          <div class="tstars">⭐⭐⭐⭐⭐</div>
+          <blockquote>"Excelente análisis de mercado y retorno de inversión para nuestro local comercial en el centro. Cerramos la operación en tiempo récord."</blockquote>
+          <div class="tauthor">
+            <div class="tavatar">CS</div>
+            <div>
+              <p class="tname">Ing. Carlos Salazar</p>
+              <p class="trole">Inversionista Comercial</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA BANNER (LIGHT LUXURY) ================= -->
+  <section class="cta-section" id="alquilar">
+    <div class="container">
+      <div class="cta-inner">
+        <div class="cta-text">
+          <h2>¿Deseas vender o alquilar tu propiedad en Paraguaná?</h2>
+          <p>Publica tu inmueble con nosotros y accede a una red de compradores calificados con promoción multicanal.</p>
+        </div>
+        <div class="cta-btns">
+          <a href="https://wa.me/+584126682909?text=Hola,%20deseo%20publicar%20mi%20propiedad%20con%20ABITE." class="btn-cta1" id="cta-pub-btn" target="_blank">
+            Publicar mi Inmueble
+          </a>
+          <a href="#contacto" class="btn-cta2" id="cta-cont-btn">Agendar Asesoría</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT SECTION ================= -->
+  <section class="contact-section" id="contacto">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="sec-tag">Atención Personalizada</div>
+          <h2 class="sec-title">Conversemos sobre tus metas inmobiliarias</h2>
+          <p class="contact-desc">Visítanos en nuestra oficina o escríbenos directamente. Estamos para asistirte en cada etapa del proceso.</p>
+
+          <div class="cinfo-list">
+            <a href="https://wa.me/+584126682909" class="cinfo-item" target="_blank">
+              <div class="cinfo-ico green">💬</div>
+              <div>
+                <p class="cil">WhatsApp Directo</p>
+                <p class="civ">+58 412 668 2909</p>
+              </div>
+            </a>
+            <a href="mailto:info@abiteve.com" class="cinfo-item">
+              <div class="cinfo-ico blue">✉️</div>
+              <div>
+                <p class="cil">Correo Electrónico</p>
+                <p class="civ">info@abiteve.com</p>
+              </div>
+            </a>
+            <div class="cinfo-item">
+              <div class="cinfo-ico red">📍</div>
+              <div>
+                <p class="cil">Ubicación de Oficina</p>
+                <p class="civ">Hotel Puerto Plata, LC-02, Casacoima, Punto Fijo, Edo. Falcón</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="csocials">
+            <a href="https://www.instagram.com/abite.ve/" class="csoc" target="_blank" title="Instagram">Instagram</a>
+            <a href="https://www.facebook.com/abite.ve/" class="csoc" target="_blank" title="Facebook">Facebook</a>
+            <a href="https://x.com/Abite_ve" class="csoc" target="_blank" title="X (Twitter)">X</a>
+            <a href="https://wa.me/+584126682909" class="csoc" target="_blank" title="WhatsApp">WhatsApp</a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <h3 class="form-title">Envíanos un Mensaje</h3>
+          <p class="form-sub">Te responderemos a la brevedad posible</p>
+
+          <div class="form-row">
+            <div class="fg">
+              <label for="cf-name">Nombre y Apellido *</label>
+              <input type="text" id="cf-name" placeholder="Tu nombre completo" required />
+            </div>
+            <div class="fg">
+              <label for="cf-phone">Teléfono / WhatsApp *</label>
+              <input type="tel" id="cf-phone" placeholder="+58 412 0000000" required />
+            </div>
+          </div>
+
+          <div class="fg">
+            <label for="cf-email">Correo Electrónico</label>
+            <input type="email" id="cf-email" placeholder="ejemplo@correo.com" />
+          </div>
+
+          <div class="fg">
+            <label for="cf-interest">¿Qué tipo de asesoría necesitas?</label>
+            <select id="cf-interest">
+              <option value="Comprar una propiedad">Comprar una propiedad</option>
+              <option value="Alquilar una propiedad">Alquilar una propiedad</option>
+              <option value="Publicar / Vender mi inmueble">Publicar / Vender mi inmueble</option>
+              <option value="Asesoría Legal y Documentos">Asesoría Legal y Documentos</option>
+              <option value="Inversión Comercial">Inversión Comercial</option>
+            </select>
+          </div>
+
+          <div class="fg">
+            <label for="cf-msg">Detalles de tu solicitud</label>
+            <textarea id="cf-msg" rows="4" placeholder="Indícanos características del inmueble, presupuesto o zona de interés..."></textarea>
+          </div>
+
+          <button type="submit" class="btn-form-submit" id="form-submit">
+            <span>Enviar Solicitud</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+              <line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LIGHT ELEGANT FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="logo footer-logo" style="display: flex; align-items: center; gap: 12px; margin-bottom: 1rem;">
+            <img src="images/logo-icon.jpg" alt="ABITE Icon" class="footer-logo-icon" style="height: 55px; width: auto; mix-blend-mode: multiply;" />
+            <img src="images/logo-text.jpg" alt="ABITE Text" class="footer-logo-text" style="height: 35px; width: auto; mix-blend-mode: multiply;" />
+          </div>
+          <p class="footer-tag">Soluciones inmobiliarias integrales y asesoría legal en Paraguaná, Punto Fijo, Estado Falcón.</p>
+        </div>
+
+        <div class="footer-cols">
+          <div class="fcol">
+            <h4>Inmuebles</h4>
+            <ul>
+              <li><a href="#propiedades">Townhouses en Terranova</a></li>
+              <li><a href="#propiedades">Casas en La Lagunita</a></li>
+              <li><a href="#propiedades">Apartamentos en Salamar</a></li>
+              <li><a href="#propiedades">Locales en el Centro</a></li>
+            </ul>
+          </div>
+          <div class="fcol">
+            <h4>Servicios</h4>
+            <ul>
+              <li><a href="#calculadora">Calculadora de Cuotas</a></li>
+              <li><a href="#contacto">Redacción de Documentos</a></li>
+              <li><a href="#contacto">Fichas Catastrales</a></li>
+              <li><a href="#contacto">Tasaciones Profesionales</a></li>
+            </ul>
+          </div>
+          <div class="fcol">
+            <h4>Contacto</h4>
+            <ul>
+              <li>📍 Hotel Puerto Plata, LC-02</li>
+              <li>📞 +58 412 668 2909</li>
+              <li>✉️ info@abiteve.com</li>
+              <li>🕒 Lun - Sáb: 8:00 AM - 6:00 PM</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 ABITE Inmobiliaria. Todos los derechos reservados.</p>
+        <p>Punto Fijo, Estado Falcón, Venezuela</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= FAVORITES DRAWER ================= -->
+  <div class="drawer-overlay" id="drawer-overlay"></div>
+  <aside class="fav-drawer" id="fav-drawer" aria-label="Panel de favoritos">
+    <div class="fav-drawer-header">
+      <div class="fav-dhead-title">
+        <svg viewBox="0 0 24 24" fill="#FF385C" width="20" height="20">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+        <h3>Propiedades Guardadas (<span id="drawer-fav-count">0</span>)</h3>
+      </div>
+      <button class="drawer-close" id="drawer-close" aria-label="Cerrar panel">✕</button>
+    </div>
+
+    <div class="fav-drawer-body" id="fav-drawer-body">
+      <!-- Inyectado por app.js -->
+    </div>
+
+    <div class="fav-drawer-footer" id="fav-drawer-footer">
+      <div class="fav-summary-row">
+        <span>Inmuebles guardados:</span>
+        <strong id="fav-summary-count">0</strong>
+      </div>
+      <button class="btn-fav-wa" id="fav-wa-inquiry">
+        <span>Consultar selección por WhatsApp</span>
+        <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+      </button>
+      <button class="btn-clear-favs" id="btn-clear-favs">Vaciar favoritos</button>
+    </div>
+  </aside>
+
+  <!-- ================= PROPERTY DETAIL MODAL ================= -->
+  <div class="modal-overlay" id="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel" id="modal-panel">
+      <!-- Modal Header -->
+      <div class="modal-topbar">
+        <button class="modal-close" id="modal-close" aria-label="Cerrar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="18" height="18">
+            <path d="M19 12H5M12 5l-7 7 7 7"/>
+          </svg>
+          <span>Regresar</span>
+        </button>
+        <div class="modal-topbar-actions">
+          <button class="modal-act-btn" id="modal-share-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+              <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
+              <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+            </svg>
+            <span>Compartir</span>
+          </button>
+          <button class="modal-act-btn modal-fav-btn" id="modal-fav-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+            <span>Guardar</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="modal-scroll">
+        <!-- Gallery -->
+        <div class="modal-gallery" id="modal-gallery">
+          <div class="gallery-main">
+            <img src="" alt="" class="gallery-main-img" id="gallery-main-img"/>
+            <span class="gallery-counter" id="gallery-counter">Foto 1 de 3</span>
+          </div>
+          <div class="gallery-thumbs" id="gallery-thumbs">
+            <!-- Inyectado dinámicamente -->
+          </div>
+        </div>
+
+        <div class="modal-body">
+          <div class="modal-main-col">
+            <!-- Title & Status -->
+            <div class="modal-hero-row">
+              <div>
+                <span class="modal-badge" id="modal-badge">En Venta</span>
+                <h1 class="modal-title" id="modal-title">Título de la Propiedad</h1>
+                <p class="modal-location" id="modal-location">
+                  <svg viewBox="0 0 24 24" fill="#FF385C" width="16" height="16">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                  </svg>
+                  <span id="modal-location-text">Ubicación</span>
+                </p>
+              </div>
+              <div class="modal-price-box">
+                <p class="modal-price" id="modal-price">$0</p>
+                <p class="modal-price-note" id="modal-price-note">Precio de venta</p>
+              </div>
+            </div>
+
+            <hr class="modal-divider"/>
+
+            <!-- Specs Grid -->
+            <div class="modal-specs-grid" id="modal-specs-grid">
+              <!-- Inyectado por JS -->
+            </div>
+
+            <hr class="modal-divider"/>
+
+            <!-- Description -->
+            <div class="modal-desc-section">
+              <h2 class="modal-sec-title">Acerca de esta propiedad</h2>
+              <p class="modal-desc" id="modal-desc">Descripción...</p>
+            </div>
+
+            <hr class="modal-divider"/>
+
+            <!-- Features -->
+            <div class="modal-features-section">
+              <h2 class="modal-sec-title">Comodidades y Beneficios</h2>
+              <div class="modal-features" id="modal-features">
+                <!-- Inyectado por JS -->
+              </div>
+            </div>
+
+            <hr class="modal-divider"/>
+
+            <!-- Map Location -->
+            <div class="modal-map-section">
+              <h2 class="modal-sec-title">Ubicación en Punto Fijo</h2>
+              <p class="modal-map-hint" id="modal-map-hint">Paraguaná, Estado Falcón, Venezuela</p>
+              <div class="modal-map-placeholder">
+                <div class="map-inner">
+                  <div class="map-radar-pulse"></div>
+                  <p id="modal-map-title">Ubicación aproximada</p>
+                  <a class="map-link" id="modal-map-link" href="#" target="_blank">
+                    <span>Abrir en Google Maps</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14">
+                      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      <polyline points="15 3 21 3 21 9"></polyline>
+                      <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sticky Sidebar -->
+          <div class="modal-side-col">
+            <div class="modal-agent-card" id="modal-agent-card">
+              <div class="mac-price-row">
+                <div>
+                  <span class="mac-price" id="mac-price">$0</span>
+                  <span class="mac-label" id="mac-label">Precio publicado</span>
+                </div>
+                <span class="mac-status-pill" id="mac-status-pill">Disponible</span>
+              </div>
+              
+              <hr class="modal-divider"/>
+
+              <div class="mac-agent-row">
+                <img src="" alt="" class="mac-agent-img" id="mac-agent-img"/>
+                <div>
+                  <p class="mac-agent-name" id="mac-agent-name">Agente</p>
+                  <p class="mac-agent-role" id="mac-agent-role">Asesor Inmobiliario</p>
+                </div>
+              </div>
+
+              <a href="#" class="mac-btn-wa" id="mac-wa-btn" target="_blank">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                </svg>
+                <span>Consultar por WhatsApp</span>
+              </a>
+
+              <button class="mac-btn-call" id="mac-call-btn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13 19.79 19.79 0 0 1 1.62 4.37 2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.09 6.09l.91-.91a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <span>Agendar visita física</span>
+              </button>
+
+              <div class="mac-guarantee">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2" width="16" height="16">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+                <span>Transacción legal protegida por ABITE</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= TOAST NOTIFICATION CONTAINER ================= -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- JavaScript Application -->
+  <script src="js/app.js"></script>
+</body>
+</html>
